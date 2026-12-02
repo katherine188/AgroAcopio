@@ -1,0 +1,10 @@
+# Binario de PocketBase (se descarga aparte)
+pocketbase
+pocketbase.exe
+# Bloqueos y logs locales: NO van al repo
+pb_data/.locks/
+pb_data/auxiliary.db*
+pb_data/logs.db*
+pb_data/*.db-wal
+pb_data/*.db-shm
+.idea/

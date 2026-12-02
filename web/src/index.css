@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-surface text-ink antialiased; }
+}
+
+@layer components {
+  .tbl { @apply w-full text-sm text-left; }
+  .tbl thead { @apply bg-surface-low text-slate-600 uppercase text-xs; }
+  .tbl th, .tbl td { @apply px-4 py-3 whitespace-nowrap; }
+  .tbl tbody tr { @apply border-t border-surface-container; }
+  .input { @apply w-full rounded-xl border border-transparent bg-surface-container px-3 py-2.5 text-sm focus:outline-none focus:border-emerald-600 focus:bg-white; }
+}
